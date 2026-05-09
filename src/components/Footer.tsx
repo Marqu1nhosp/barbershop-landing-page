@@ -99,7 +99,7 @@ export default function Footer() {
                         </motion.div>
 
                         {/* Footer Links */}
-                        {Object.entries(footerLinks).map(([category, links], idx) => (
+                        {Object.entries(footerLinks).map(([category, links]) => (
                             <motion.div
                                 key={category}
                                 variants={itemVariants}
